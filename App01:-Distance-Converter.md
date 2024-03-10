@@ -53,9 +53,18 @@ One Sample Conversion with valid data
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+
+![screenshot2](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/405c106c-aae0-44eb-980f-fb0f726ec47b)
+
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+
+![screenshot3](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/3b30b7b4-0dfc-438e-998b-8185ebffd3f4)
+
+
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
@@ -63,31 +72,38 @@ Screen shots showing that the outstanding features are working
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![UnitTesting](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/08f85fbf-98ee-4588-be45-30a192187080)
 
-*This screen shot needs replacing by the students own unit testing*
+
+
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | Test has worked|
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 |Test has worked |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | Test has worked|
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | Test has worked|
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | Test has worked|
+| 06 | Miles to Metres | miles = 2.0 | 3218.68 | 3218.68 | Test has worked|
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 |Test has worked |
+| 08 | Metres to Miles| metres = 3218.69 | 2.0 | 2.0 |Test has worked |
+| 09 | Metres to Feet | metres = 1.0 | 3.28 | 3.28 | Test has worked|
+| 10 | Metres to Feet | metres = 2.0 | 6.56 | 6.56 |Test has worked |
+| 11 | Feet to Metres | feet = 3.28 | 1.0 | 1.0 | Test has worked|
+| 12 | Feet to Metres | feet = 6.56 | 2.0 | 2.0 |Test has worked |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| INVALID NUMBER! Please enter a valid choice. | Test has worked |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Invalid entry & repeat | Test has worked |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Invalid choice! Please select a valid option. | Test has worked|
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. There are only 3 units available. It could be better if there were more units.
+2. There could be a conversion history for a better user experience.
+3. There should be an option for users to enter their own unit conversions.
+4. If users want to change the unit and then want to change the unit, they would need to restart the app because, on the app, you cannot go back to change the unit.
+5. There should be a web version and user interface needs to be improved
