@@ -51,22 +51,42 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 *Please replace this example console screen shot*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+![BMI](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/97d731a3-9dd5-42d3-8eba-e087ce3327a3)
+
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+   
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+| 01 | Min Underweight Imperial | stones = 7, pounds = 10, feet = 5, inches = 8 | BMI = 16.42 | BMI is 16.42, underweight | Test worked |
+| 02 | Min Underweight Metric | Height = 1.625m , Weight = 45.5kg | BMI = 17.23 | BMI is 17.23, Underweight | Test worked |
+| 03 | Max Underweight Imperial | Height = 5'4", Weight = 105lb | BMI = 18 | BMI is 18, Underweight Range |  |
+| 04 | Max Underweight Metric | Height = 162.5cm , Weight = 47.1kg | BMI = 18 | BMI is 18, Underweight Range |  |
+| 05 | Min Normal Imperial | Height = 5'4", Weight = 110lb| BMI = 18 | BMI is 18, Normal Range |  |
+| 06 | Min Normal Metric | Height = 162.5cm , Weight = 50kg | BMI = 18 | BMI is 18, Normal Range |  |
+| 07 | Max Normal Imperial | Height = 5'4", Weight = 145lb | BMI = 24 | BMI is 24, Normal Range |  |
+| 08 | Max Normal Metric | Height = 162.5cm , Weight = 65.9kg | BMI = 24 | BMI is 24, Normal Range |  |
+| 09 | Min Overweight Imperial | Height = 5'4", Weight = 150lb| BMI = 25 | BMI is 25, Overweight Range |  |
+| 10 | Min Overweight Metric | Height = 162.5cm , Weight = 68.2kg | BMI = 18 | BMI is 25, Overweight Range |  |
+| 11 | Max Overweight Imperial | Height = 5'4", Weight = 170lb | BMI = 29 | BMI is 29, Overweight  Range |  |
+| 12 | Max Overweight Metric | Height = 162.5cm , Weight = 77.3kg | BMI = 29 | BMI is 29, Overweight Range |  |
+| 13 | Min Obese Cl1 Imperial | Height = 5'4", Weight = 180lb | BMI = 30 | BMI is 30, Obese Cl1 Range |  |
+| 14 | Min Obese Cl1 Metric | Height = 162.5cm , Weight = 88.8kg | BMI = 30 | BMI is 30, Obese Cl1 Range |  |
+| 15 | Max Obese Cl1 Imperial | Height = 5'4", Weight = 200lb | BMI = 34 | BMI is 34, Obese Cl1 Range |  |
+| 16 | Max Obese Cl1 Metric | Height = 162.5cm , Weight = 90.9kg | BMI = 34 | BMI is 34, Obese Cl1 Range |  |
+| 17 | Min Obese Cl2 Imperial | Height = 5'4", Weight = 205lb| BMI = 35 | BMI is 35, Obese Cl2 Range |  |
+| 18 | Min Obese Cl2 Metric | Height = 162.5cm , Weight = 93.2kg | BMI = 35 | BMI is 35, Obese Cl2 Range |  |
+| 19 | Max Obese Cl2 Imperial | Height = 5'4", Weight = 210lb | BMI = 36 | BMI is 36, Obese Cl2  Range |  |
+| 20 | Max Obese Cl2  Metric | Height = 162.5cm , Weight = 95.5kg | BMI = 36 | BMI is 36, Obese Cl2 Range |  |
+| 21 | Min Obese Cl3 Imperial | Height = 5'4", Weight = 215lb | BMI = 25 | BMI is 37, Obese Cl3 Range |  |
+| 22 | Min Obese Cl3 Metric | Height = 162.5cm , Weight = 97.7kg | BMI = 18 | BMI is 37, Obese Cl3 Range |  |
+| 23 | Min Obese Cl3 Imperial | Height = 5'4", Weight = 215lb | BMI = 25 | BMI is 37, Obese Cl3 Range |  |
+| 24 | Min Obese Cl3 Metric | Height = 162.5cm , Weight = 97.7kg | BMI = 18 | BMI is 37, Obese Cl3 Range |  |
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
