@@ -61,17 +61,17 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
+|:---:|-----|------|------|------|------| 
 | 01 | Min Underweight Imperial | stones = 7, pounds = 10, feet = 5, inches = 8 | BMI = 16.42 | BMI is 16.42, underweight | Test worked |
 | 02 | Min Underweight Metric | Height = 1.625m , Weight = 45.5kg | BMI = 17.23 | BMI is 17.23, Underweight | Test worked |
-| 03 | Max Underweight Imperial | Height = 5'4", Weight = 105lb | BMI = 18 | BMI is 18, Underweight Range |  |
-| 04 | Max Underweight Metric | Height = 162.5cm , Weight = 47.1kg | BMI = 18 | BMI is 18, Underweight Range |  |
-| 05 | Min Normal Imperial | Height = 5'4", Weight = 110lb| BMI = 18 | BMI is 18, Normal Range |  |
-| 06 | Min Normal Metric | Height = 162.5cm , Weight = 50kg | BMI = 18 | BMI is 18, Normal Range |  |
-| 07 | Max Normal Imperial | Height = 5'4", Weight = 145lb | BMI = 24 | BMI is 24, Normal Range |  |
-| 08 | Max Normal Metric | Height = 162.5cm , Weight = 65.9kg | BMI = 24 | BMI is 24, Normal Range |  |
-| 09 | Min Overweight Imperial | Height = 5'4", Weight = 150lb| BMI = 25 | BMI is 25, Overweight Range |  |
-| 10 | Min Overweight Metric | Height = 162.5cm , Weight = 68.2kg | BMI = 18 | BMI is 25, Overweight Range |  |
+| 03 | Max Underweight Imperial | stones = 9, pounds = 9, height = 6 feet, height = 0 inches | BMI = 18.31 | BMI is 18.31, Underweight | Test worked |
+| 04 | Max Underweight Metric | Height = 1.625m , Weight = 48kg | BMI = 18.18 | BMI is 18.18, Underweight  |Test worked  |
+| 05 | Min Normal Imperial | Height = 5 feet, height = 10 inches, Weight = 10 stones, weight = 5 pounds| BMI = 20.81 | BMI is 20.81, Normal |Test worked  |
+| 06 | Min Normal Metric | Height = 1.625m , Weight = 50kg | BMI = 18.93 | BMI is 18.93, Normal | Test worked |
+| 07 | Max Normal Imperial | Height = 5 feet, height = 3 inches, Weight = 10 stones, weight = 0 pounds | BMI = 24.80 | BMI is 24.80, Normal | Test worked |
+| 08 | Max Normal Metric | Height = 1.75m , Weight = 60kg | BMI = 19.59 | BMI is 19.59, Normal | Test worked |
+| 09 | Min Overweight Metric | Height = 1.625m, Weight = 65.9kg | BMI = 24.96 | BMI is 24.96, Overweight  | Test worked |
+| 10 | Min Overweight Imperial | Height = 162.5cm , Weight = 68.2kg | BMI = 18 | BMI is 25, Overweight Range |  |
 | 11 | Max Overweight Imperial | Height = 5'4", Weight = 170lb | BMI = 29 | BMI is 29, Overweight  Range |  |
 | 12 | Max Overweight Metric | Height = 162.5cm , Weight = 77.3kg | BMI = 29 | BMI is 29, Overweight Range |  |
 | 13 | Min Obese Cl1 Imperial | Height = 5'4", Weight = 180lb | BMI = 30 | BMI is 30, Obese Cl1 Range |  |
