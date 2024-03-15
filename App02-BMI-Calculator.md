@@ -71,11 +71,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 07 | Max Normal Imperial | Height = 5 feet, height = 3 inches, Weight = 10 stones, weight = 0 pounds | BMI = 24.80 | BMI is 24.80, Normal | Test worked |
 | 08 | Max Normal Metric | Height = 1.75m , Weight = 60kg | BMI = 19.59 | BMI is 19.59, Normal | Test worked |
 | 09 | Min Overweight Metric | Height = 1.625m, Weight = 65.9kg | BMI = 24.96 | BMI is 24.96, Overweight  | Test worked |
-| 10 | Min Overweight Imperial | Height = 162.5cm , Weight = 68.2kg | BMI = 18 | BMI is 25, Overweight Range |  |
-| 11 | Max Overweight Imperial | Height = 5'4", Weight = 170lb | BMI = 29 | BMI is 29, Overweight  Range |  |
-| 12 | Max Overweight Metric | Height = 162.5cm , Weight = 77.3kg | BMI = 29 | BMI is 29, Overweight Range |  |
-| 13 | Min Obese Cl1 Imperial | Height = 5'4", Weight = 180lb | BMI = 30 | BMI is 30, Obese Cl1 Range |  |
-| 14 | Min Obese Cl1 Metric | Height = 162.5cm , Weight = 88.8kg | BMI = 30 | BMI is 30, Obese Cl1 Range |  |
+| 10 | Min Overweight Imperial | Height = 5 feet, Height = 3 inches, Weight = 10 stones, weight = 6pounds | BMI = 25.86 | BMI is 25.86, Overweight | Test worked |
+| 11 | Max Overweight Imperial | Height = 5 feet, Height = 3 inches, Weight = 11 Stones, Weight = 2pounds| BMI = 27.63 | BMI is 27.63, Overweight | Test worked |
+| 12 | Max Overweight Metric | Height = 1.625m , Weight = 77.3kg | BMI = 29.27 | BMI is 29.27, Overweight | Test worked |
+| 13 | Min Obese Class1 Imperial | Height = 5 feet, Height = 3 Inches, Weight = 12 Stones, Weight = 3 Pounds| BMI = 30.29 | BMI is 30.29, Obese | Test Worked | 
+| 14 | Min Obese Cl1 Metric | Height = 1.625m , Weight = 79.5kg | BMI = 30.11 | BMI is 30.11, Obese | Test Worked |
 | 15 | Max Obese Cl1 Imperial | Height = 5'4", Weight = 200lb | BMI = 34 | BMI is 34, Obese Cl1 Range |  |
 | 16 | Max Obese Cl1 Metric | Height = 162.5cm , Weight = 90.9kg | BMI = 34 | BMI is 34, Obese Cl1 Range |  |
 | 17 | Min Obese Cl2 Imperial | Height = 5'4", Weight = 205lb| BMI = 35 | BMI is 35, Obese Cl2 Range |  |
