@@ -76,16 +76,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 12 | Max Overweight Metric | Height = 1.625m , Weight = 77.3kg | BMI = 29.27 | BMI is 29.27, Overweight | Test worked |
 | 13 | Min Obese Class1 Imperial | Height = 5 feet, Height = 3 Inches, Weight = 12 Stones, Weight = 3 Pounds| BMI = 30.29 | BMI is 30.29, Obese | Test Worked | 
 | 14 | Min Obese Cl1 Metric | Height = 1.625m , Weight = 79.5kg | BMI = 30.11 | BMI is 30.11, Obese | Test Worked |
-| 15 | Max Obese Cl1 Imperial | Height = 5'4", Weight = 200lb | BMI = 34 | BMI is 34, Obese Cl1 Range |  |
-| 16 | Max Obese Cl1 Metric | Height = 162.5cm , Weight = 90.9kg | BMI = 34 | BMI is 34, Obese Cl1 Range |  |
-| 17 | Min Obese Cl2 Imperial | Height = 5'4", Weight = 205lb| BMI = 35 | BMI is 35, Obese Cl2 Range |  |
-| 18 | Min Obese Cl2 Metric | Height = 162.5cm , Weight = 93.2kg | BMI = 35 | BMI is 35, Obese Cl2 Range |  |
-| 19 | Max Obese Cl2 Imperial | Height = 5'4", Weight = 210lb | BMI = 36 | BMI is 36, Obese Cl2  Range |  |
-| 20 | Max Obese Cl2  Metric | Height = 162.5cm , Weight = 95.5kg | BMI = 36 | BMI is 36, Obese Cl2 Range |  |
-| 21 | Min Obese Cl3 Imperial | Height = 5'4", Weight = 215lb | BMI = 25 | BMI is 37, Obese Cl3 Range |  |
-| 22 | Min Obese Cl3 Metric | Height = 162.5cm , Weight = 97.7kg | BMI = 18 | BMI is 37, Obese Cl3 Range |  |
-| 23 | Min Obese Cl3 Imperial | Height = 5'4", Weight = 215lb | BMI = 25 | BMI is 37, Obese Cl3 Range |  |
-| 24 | Min Obese Cl3 Metric | Height = 162.5cm , Weight = 97.7kg | BMI = 18 | BMI is 37, Obese Cl3 Range |  |
+| 15 | Max Obese Cl1 Imperial | Height = 5 feet, height = 3 inches, weight = 13 stones, Weight = 1 pounds | BMI = 32.42 | BMI is 32.42, Obese |Test worked  |
+| 16 | Max Obese Cl1 Metric | Height = 1.625m , Weight = 90.9kg | BMI = 34.42 | BMI is 34.42, Obese | Test worked|
+| 17 | Min Obese Cl2 Imperial | Height = 5 feet, height=3 inches, weight = 14 stones, Weight = 11 pounds| BMI = 36.67 | BMI is 36.67, Obese | Test worked |
+| 18 | Min Obese Cl2 Metric | Height = 1.625m , Weight = 93.2kg | BMI = 35.29 | BMI is 35.29, Obese | Test worked |
+| 19 | Max Obese Cl2 Imperial | Height = 5 feet, Height = 3 inches, Weight = 15 stones, Weight = 6 pounds | BMI = 38.26 | BMI is 38.26, Obese  | Test worked |
+| 20 | Max Obese Cl2  Metric | Height = 1.625m , Weight = 95.5kg | BMI = 36.17 | BMI is 36.17, Obese | Test worked |
+| 21 | Min Obese Cl3 Imperial | Height = 5'4", Weight = 215lb | BMI = 25 | BMI is 37, Obese |  |
+| 22 | Min Obese Cl3 Metric | Height = 1.625m , Weight = 97.7kg | BMI = 37 | BMI is 37, Obese Cl3 Range |Test worked |
+| 23 | Max Obese Cl3 Imperial | Height = 5'4", Weight = 215lb | BMI = 25 | BMI is 37, Obese Cl3 Range |  |
+| 24 | Max Obese Cl3 Metric | Height = 1.625m , Weight = 200kg | BMI = 75.74 | BMI is 75.74, Obese |Test worked  |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
