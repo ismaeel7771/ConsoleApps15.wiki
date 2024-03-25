@@ -12,8 +12,11 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Outstanding Features
 6. A Mobile phone version of the App which can save, open and edit the student and their marks
 7. Add code to display the student grades as a pie chart.
-[Adding Student Marks in a Web Page](https://www.youtube.com/watch?v=c5IdbdZGIbg&ab_channel=DerekPeacock)     
+
+[Adding Student Marks in a Web Page](https://www.youtube.com/watch?v=c5IdbdZGIbg&ab_channel=DerekPeacock) 
+    
 [Adding a Google Chart to the Web Version](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)
+
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
 | 70-100 | A | First Class |
@@ -21,6 +24,7 @@ The first version of this application will allow a tutor to enter a single mark 
 | 50-59 | C | Lower Second Class |
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
+
 ## Design
 ### UML: Use Case Diagram
 *to be inserted by the student*
