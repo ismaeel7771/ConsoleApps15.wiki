@@ -43,6 +43,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Class Diagram (10 Marks)
 ### UML Class Diagram
 *The student should add a full class diagram here*
+![App02_ClassDiagram](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/f1b53ea6-4ea6-4e5f-964c-8199ed994a03)
+
+
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -82,9 +85,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 18 | Min Obese Cl2 Metric | Height = 1.625m , Weight = 93.2kg | BMI = 35.29 | BMI is 35.29, Obese | Test worked |
 | 19 | Max Obese Cl2 Imperial | Height = 5 feet, Height = 3 inches, Weight = 15 stones, Weight = 6 pounds | BMI = 38.26 | BMI is 38.26, Obese  | Test worked |
 | 20 | Max Obese Cl2  Metric | Height = 1.625m , Weight = 95.5kg | BMI = 36.17 | BMI is 36.17, Obese | Test worked |
-| 21 | Min Obese Cl3 Imperial | Height = 5'4", Weight = 215lb | BMI = 25 | BMI is 37, Obese |  |
-| 22 | Min Obese Cl3 Metric | Height = 1.625m , Weight = 97.7kg | BMI = 37 | BMI is 37, Obese Cl3 Range |Test worked |
-| 23 | Max Obese Cl3 Imperial | Height = 5'4", Weight = 215lb | BMI = 25 | BMI is 37, Obese Cl3 Range |  |
+| 21 | Max Obese Cl3 Imperial | Height = 5 feet, height = 0 inches, weight - 15.357 stones, Weight = 215 pounds | BMI = 83.98 | BMI is 83.98, Obese | Test worked |
+| 22 | Min Obese Cl3 Metric | Height = 1.625m , Weight = 97.7kg | BMI = 37 | BMI is 37, Obese |Test worked |
+| 23 | Min Obese Cl3 Imperial | Height = 5 feet, Height = 0 inches, Weight = 14 stones, Weight = 9 pounds| BMI = 40.04 | BMI is 40.04, Obese | Test worked |
 | 24 | Max Obese Cl3 Metric | Height = 1.625m , Weight = 200kg | BMI = 75.74 | BMI is 75.74, Obese |Test worked  |
 
 ## Evaluation
