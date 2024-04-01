@@ -35,7 +35,14 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/c48e4d15-216f-4cd3-9238-43c356e07db2)
+
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/efe2801c-7a01-4f4e-8b71-f3d45c78bdb4)
+
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/9b697fda-1d35-427f-9592-5d78fa04c74f)
+
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/d3e79a1e-9c78-41f2-9bb5-8bc2547fbce4)
+
 
 ### Results of Unit Testing (44 Marks)
 ### Results of Unit Testing
