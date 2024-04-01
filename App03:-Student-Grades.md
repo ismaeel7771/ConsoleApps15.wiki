@@ -29,7 +29,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram 
-*to be inserted by the student*
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/27235fae-d419-48a6-b50d-2e237e61826f)
+
 ## Testing
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
@@ -38,7 +39,9 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ### Results of Unit Testing (44 Marks)
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/133d5392-077f-4847-942d-956972dff4e3)
+
+
 ## Evaluation (20 Marks)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
