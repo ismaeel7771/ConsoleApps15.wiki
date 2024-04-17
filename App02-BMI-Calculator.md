@@ -92,8 +92,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Could be better if there was a graphical visualisation to help users track their progress.
+2. I would of added goals which could of allowed users to enter their goals and then keep track of their goals.
+3. Could of been better if there was user profiles for different users and a saving feature to save their measurements over time and track their performance.
+4. could of been a option for users to define custom BMI categories to help meet their specific health guidelines and make the application more personalised.
+5. the criteria that were initially set were met to a good standard
