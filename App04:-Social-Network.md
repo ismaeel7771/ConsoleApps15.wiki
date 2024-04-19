@@ -64,8 +64,8 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Would be better if there was a emoji reaction feactures for users to react to posts with the emojis and comment on the posts with the emojis.
+2. There could of been a comment deletion feature that would detect rude and innapropriate comments on the post and then delete them.
+3. There could of been a feature for users to comment using Gif on the posts.
+4. There could of been a trending topic section which shows the posts with the most comments and likes.
+5. There could of been a notificiation feature that would notify the users whenever a new post is posted and also notify thwe person who posted the posts whenever a user likes or comments on the post.
