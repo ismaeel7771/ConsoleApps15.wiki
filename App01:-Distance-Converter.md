@@ -51,7 +51,8 @@ using a different colour other than blue.*
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![image1forApp1](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/78239e1c-166a-463b-b867-713b88e42886)
+
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
