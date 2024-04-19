@@ -52,8 +52,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Evaluation (20 Marks)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Could be better if each student has a login and a profile so then when the grade is displayed it would show the user and the grade they got and how many marks they needed to get higher grade.
+2. Could have improved if each student had their own profile which would be easy for the teacher to track each students profile.
+3. Could be better if there was a feature that would allow the teacher to change the grade boundaries.
+4. Could be better if there was a portal for the parents to see their students grades.
+5. Could be better if there was a graph showing the grades of each users.
