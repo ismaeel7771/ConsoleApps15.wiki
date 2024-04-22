@@ -32,6 +32,8 @@ The user can:-
 *to be replaced by the student*      
 [Example Use Case Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04%20UseCaseDiagram.pdf)
 
+![App04uml](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/629ee5e0-fc02-4044-b022-ebba0c2f56a1)
+
 ### UML: Class Diagram
 *to be replaced by the student*
 *to be replaced by the student*      
