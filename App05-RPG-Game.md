@@ -38,14 +38,17 @@ The game must be based on an Object-Oriented approach using at least three class
 ## Use Case Descriptions 
 | Use Case          | Description                                                                                                         |
 |-------------------|---------------------------------------------------------------------------------------------------------------------|
-| Start Game        | Initiates the game, loading the first level and player's starting parameters.                                                     |
+| Start Game        | Initiates the game, loading the first level and player's starting parameters.        |
 | Exit Game               | Allows the player to exit the game at any time.                      |
-|  Game Loop             | Controls the main game loop, including player movement, shooting, and enemy behavior.                                                            |
-| Level 1          |  Represents the first level of the game.                                       |
-| Restart Button    | When the player wins or loses and the end screen is shown, the restart button is also shown, which restarts the game.                                                         |
-| Player Health == 0| When the player gets hit by enemy bullets, the player's health reduces by 50%. If the player gets hit twice, they die. If the player comes into contact with the enemies, they immediately die. |
-| All Enemies Dead  | When the player shoots projectiles at the enemies and hits them, the enemies die. Once all enemies are dead, the condition is met.                                             |
-| Player Health > 0 | If the player's health is above 0, then they haven't lost, and the game still continues unless all enemies are dead.                                                           |
+|  Game Loop             | Controls the main game loop, including player movement, shooting, and enemy behaviour.       |
+| Level 1          |  Represents the first level of the game.          |
+| Level 2          | Represents the second level of the game.        |
+| Level 3          | Represents the third level of the game. |
+| Complete Level |  Occurs when the player successfully eliminates all enemies in a level.       |
+| Game Over | Happens when the player's health reaches zero, indicating the end of the game.    |
+| Win Game  | Triggered when the player completes all three levels successfully.                |
+| Save Score | Allows the player to save their score after completing the game.                  |
+| Play Again | Allows the player to start a new game after winning or losing.                   |
 ## Game Class Diagram 
 
 
