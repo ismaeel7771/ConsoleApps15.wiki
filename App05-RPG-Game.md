@@ -51,9 +51,12 @@ The game must be based on an Object-Oriented approach using at least three class
 | Play Again | Allows the player to start a new game after winning or losing.                   |
 ## Game Class Diagram 
 
+![5 drawio](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/f3475ffb-ef0c-47c5-9eb7-f10bd68f475f)
 
 
 ## Game Class Diagram 
+
+
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 
 # Game Testing
