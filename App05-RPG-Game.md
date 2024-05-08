@@ -38,10 +38,10 @@ The game must be based on an Object-Oriented approach using at least three class
 ## Use Case Descriptions 
 | Use Case          | Description                                                                                                         |
 |-------------------|---------------------------------------------------------------------------------------------------------------------|
-| Start Game        | When the user clicks start game, the game draws all the sprites and the event loop starts, this is the start of the game.                                                     |
-| Win               | When the player defeats all the enemies in the world, and is still alive, the player has won.                      |
-| Lose              | When the player's health reaches 0, the player has lost.                                                            |
-| Game End          | When the player wins or loses, the appropriate text is displayed on screen (e.g., "You Win" or "You Lose") and the end screen is shown.                                        |
+| Start Game        | Initiates the game, loading the first level and player's starting parameters.                                                     |
+| Exit Game               | Allows the player to exit the game at any time.                      |
+|  Game Loop             | Controls the main game loop, including player movement, shooting, and enemy behavior.                                                            |
+| Level 1          |  Represents the first level of the game.                                       |
 | Restart Button    | When the player wins or loses and the end screen is shown, the restart button is also shown, which restarts the game.                                                         |
 | Player Health == 0| When the player gets hit by enemy bullets, the player's health reduces by 50%. If the player gets hit twice, they die. If the player comes into contact with the enemies, they immediately die. |
 | All Enemies Dead  | When the player shoots projectiles at the enemies and hits them, the enemies die. Once all enemies are dead, the condition is met.                                             |
