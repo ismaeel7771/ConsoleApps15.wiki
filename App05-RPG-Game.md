@@ -9,25 +9,25 @@ You can start the game from scratch with a new MonogGame project (see the videos
 [App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)      
 [Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
    
-![MonoGame](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05%20MonoGame.jpg)
 # General Game Requirements
 *The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
 The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features.  You can use other languages such as Java or Python.
-## Basic Features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-3. As the player proceeds their score can be increased by certain acts.
-4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-5. There should be graphical setting or background for the game.
-## Advanced Features
-6. The game contains fixed objects such as walls, trees, rocks.
-7. The game should contain collision detection between the player object and other objects
-8. Some of the moving characters are animated.
-9. The game contains projectiles
-10. The game can spawn enemies
-## Outstanding Features
-11. The game contains sound effects and music
-12. The game demonstrates outstanding game play
+##  Features of my game
+Absolutely! Here's the updated list, including the feature of the game ending when the character loses all their hearts:
+
+1. Character Movement: The character can freely move in all directions across the screen, providing dynamic gameplay.
+2. Shooting Mechanics: Players can shoot bullets at enemies, with successful hits resulting in enemy health depletion and eventual elimination.
+3. Level Progression: The game consists of three levels, each with a set number of enemies. Background images change with each level to reflect new environments and challenges.
+4. Game Completion: Successfully clearing all three levels leads to victory, signaling the end of the game.
+5. Scoreboard Functionality: Players can save their scores on a scoreboard, allowing for competition and comparison with other players.
+6. Restart Option: There's an option to restart the game, providing players with the opportunity to replay and improve their performance.
+7. Audio Features: The game includes background music to enhance the atmosphere and explosion sounds to add excitement to gameplay.
+8. Life System: The player's character starts with three hearts. Losing all three hearts results in the game ending.
+9. Score Increment: Shooting enemies increases the player's score, rewarding accuracy and skillful gameplay.
+10. Ammo Collection: Players can collect additional ammo bullets throughout the levels, ensuring they have enough firepower to tackle the increasing challenges.
+11. Rocket Collection: Rockets can be collected as power-ups, allowing players to unleash devastating attacks on enemies for a limited time.
+12. Health Collection: Health pickups are scattered throughout the levels, allowing players to replenish their character's health and stay in the fight longer.
+13. Shield Collection: Shield power-ups can be collected, providing temporary protection from enemy attacks and reducing damage taken.
 # Game Analysis & Design
 
 ## Game Use Case Diagram 
@@ -51,7 +51,8 @@ The game must be based on an Object-Oriented approach using at least three class
 | Play Again | Allows the player to start a new game after winning or losing.                   |
 ## Game Class Diagram 
 
-![5 drawio](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/f3475ffb-ef0c-47c5-9eb7-f10bd68f475f)
+![Untitled Diagram-Page-28 drawio](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/774b9de5-3795-4dba-b43e-82dcb828c8a6)
+
 
 
 ## Game Class Diagram 
@@ -60,8 +61,7 @@ The game must be based on an Object-Oriented approach using at least three class
 *Sprites Inheritance: This must be reverse engineered after coding is completed*
 
 # Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
+
 
 ## Screen Shots
 *At least 4 screen shots Game start, middle and end
@@ -112,10 +112,14 @@ Lose:
 https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/397264e7-dc09-4182-a66e-1a8b6485044c
 
 
-
+# Game file link
+https://drive.google.com/drive/folders/1OviCrl6FoxrgccHcvPtmrbRuMRLSAThL?usp=sharing
 
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 
+Absolutely, here's the revised version:
+
+To make the game even better, we could add more types of bad guys with different tricks and make big boss fights at the end of each level. Also, putting in extra power-ups like speed boosts or special shields could make things more interesting. It would be awesome to let friends play together too, either helping each other or competing in multiplayer mode. Plus, we could save players' scores in a database when they make it onto the leaderboard and letting players change how their character looks or gets stronger. That way, everyone can have more fun playing the game their own way. 
 
