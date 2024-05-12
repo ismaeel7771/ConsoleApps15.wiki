@@ -92,6 +92,108 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 23 | Min Obese Cl3 Imperial | Height = 5 feet, Height = 0 inches, Weight = 14 stones, Weight = 9 pounds| BMI = 40.04 | BMI is 40.04, Obese | Test worked |
 | 24 | Max Obese Cl3 Metric | Height = 1.625m , Weight = 200kg | BMI = 75.74 | BMI is 75.74, Obese |Test worked  |
 
+### Test Number 01
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/63124082-6a2a-4b66-9632-86228d5c10b6)
+
+
+### Test Number 02
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/773bced9-68c8-4ed6-aab9-5dd9da778ca8)
+
+
+### Test Number 03
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/36a28c41-1240-4d1f-9eb1-f4c31d6b0bcc)
+
+
+### Test Number 04
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/d0ea7496-ed8d-4448-b0b8-8b9f7ce70bfb)
+
+
+
+### Test Number 05
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/ef00db15-2c4e-4576-ba1c-b7d66a5c448e)
+
+
+### Test Number 06
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/ccfa6b77-be6e-479d-8520-a349d47e3dc3)
+
+
+### Test Number 07
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/c993e960-a67b-484e-ba02-57438c60828a)
+
+
+### Test Number 08
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/a82c3b35-20da-454b-8d43-91644572b627)
+
+
+### Test Number 09
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/d4de8db0-410b-4157-bc7a-9a0e7dc19c8f)
+
+
+### Test Number 10 
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/4cacbd71-4831-4ed5-a97c-c8c88bf6ada8)
+
+
+### Test Number 11
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/baccd98e-bf5e-4c35-907d-fb0677a774e2)
+
+
+### Test Number 12
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/6d48e962-8436-4929-9a97-18781d036836)
+
+
+### Test Number 13
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/89cda4b1-e222-4217-acb2-aa361460b556)
+
+
+### Test Number 14
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/12cefa15-d80a-40af-b647-70f4410e89a8)
+
+
+### Test Number 15
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/64ec676c-60a4-4302-8410-7987598b7cdf)
+
+
+### Test Number 16
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/992ba300-5030-466b-97f1-d5060711e5ec)
+
+
+### Test Number 17
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/5d216783-62a6-452e-8275-ef98fcec9ff6)
+
+
+### Test Number 18
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/545ccf32-4659-4f4c-8438-00d6ff413a9b)
+
+
+### Test Number 19
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/52faf9da-481b-4456-a2c3-df45db5a3f10)
+
+
+### Test Number 20
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/4c8f78f4-5126-4c46-887a-e74df0ee34df)
+
+
+### Test Number 21
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/9e1e018b-6540-473c-bd6e-3312837663e2)
+
+
+### Test Number 22
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/4b49e95f-609e-4388-96fe-1ecc3da56aaa)
+
+
+### Test Number 23
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/7788539e-e449-43d8-a4e3-6bd653cb6131)
+
+
+### Test Number 24
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/967d1448-a15f-4bca-8019-0e3aa90443ac)
+
+
+
+
+
+
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Could be better if there was a graphical visualisation to help users track their progress.
