@@ -119,7 +119,6 @@ https://drive.google.com/drive/folders/1OviCrl6FoxrgccHcvPtmrbRuMRLSAThL?usp=sha
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 
-Absolutely, here's the revised version:
 
 To make the game even better, we could add more types of bad guys with different tricks and make big boss fights at the end of each level. Also, putting in extra power-ups like speed boosts or special shields could make things more interesting. It would be awesome to let friends play together too, either helping each other or competing in multiplayer mode. Plus, we could save players' scores in a database when they make it onto the leaderboard and letting players change how their character looks or gets stronger. That way, everyone can have more fun playing the game their own way. 
 
