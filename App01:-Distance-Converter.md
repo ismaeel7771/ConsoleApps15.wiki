@@ -97,12 +97,61 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 11 | Feet to Metres | feet = 3.28 | 1.0 | 1.0 | Test has worked|
 | 12 | Feet to Metres | feet = 6.56 | 2.0 | 2.0 |Test has worked |
 
+### Test Number 01
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/dec2c3a7-6700-49e7-8573-9bd1e0aa4c6c)
+
+### Test Number 02
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/1d82d263-8702-4ad5-9c7d-e29c3852e5fe)
+
+### Test Number 03
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/7c75123b-b123-4a92-9e61-78da4fd8e8ef)
+
+### Test Number 04
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/be86e757-2c1f-4e8e-afa6-c7dfe05d5d95)
+
+
+### Test Number 05
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/7cb72deb-8341-4325-940a-87b8ca584b31)
+
+### Test Number 06
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/146ca096-b16e-4741-96cd-60ef70935671)
+
+### Test Number 07
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/5153e413-227e-44a3-9a1d-e35e3baf596e)
+
+### Test Number 08
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/c718dcc6-9d27-453c-90e7-e5e06e325963)
+
+### Test Number 09
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/bf369816-90d8-41aa-ac72-fea0beb8e76c)
+
+### Test Number 10 
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/24901550-08ff-40ba-b974-1448de8c8e66)
+
+### Test Number 11
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/3f5e0b52-9b7e-4193-b823-753395aa065b)
+
+### Test Number 12
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/927f028c-adfc-4f7a-a492-f7bb19df7f4a)
+
+
+
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| INVALID NUMBER! Please enter a valid choice. | Test has worked |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Invalid entry & repeat | Test has worked |
 | 02 | Invalid distance | miles = -50 | Error Message & repeat | Invalid entry & repeat | Test has worked |
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Invalid choice! Please select a valid option. | Test has worked|
+
+### Test 01
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/fd5d911b-fe2c-4b80-a732-736317d953da)
+
+### Test 02
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/9ab19334-b8d8-4d80-9eec-b0d6ff79c2cd)
+
+### Test 03
+![image](https://github.com/ismaeel7771/ConsoleApps15/assets/145754916/61728432-c947-46ca-b8e2-bb00443e6c79)
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
