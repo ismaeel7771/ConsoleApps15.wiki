@@ -13,7 +13,6 @@ You can start the game from scratch with a new MonogGame project (see the videos
 *The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
 The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features.  You can use other languages such as Java or Python.
 ##  Features of my game
-Absolutely! Here's the updated list, including the feature of the game ending when the character loses all their hearts:
 
 1. Character Movement: The character can freely move in all directions across the screen, providing dynamic gameplay.
 2. Shooting Mechanics: Players can shoot bullets at enemies, with successful hits resulting in enemy health depletion and eventual elimination.
